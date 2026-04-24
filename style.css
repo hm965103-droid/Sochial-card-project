@@ -1,0 +1,88 @@
+:root{
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey: hsl(0, 0%, 20%);
+    --DarkGrey: hsl(0, 0%, 12%);
+    --OffBlack: hsl(0, 0%, 8%);
+}
+@font-face{
+    font-family:'cairo' ;
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+@font-face {
+    font-family: 'cairo';
+    src: url(assets/fonts/static/Inter-Bold.ttf);
+}
+@font-face {
+    font-family: 'cairo';
+    src: url(assets/fonts/static/Inter-Regular.ttf);
+}
+@font-face {
+    font-family: 'cairo';
+    src: url(assets/fonts/static/Inter-SemiBold.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'cairo';
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-color:var(--OffBlack);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body .card{
+    display: block;
+    background-color: var(--DarkGrey);
+    border-radius: 10px;
+    height: 600px;
+    width: 40%;
+    padding: 25px;
+}
+body .card .logo{
+    display: flex;
+    justify-content: center;
+}
+img{
+    border-radius: 50%;
+    width: 30%;
+}
+body .card .info :nth-child(1){
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    color: var(--White);
+    margin-bottom: 15px;
+}
+body .card .info :nth-child(2){
+    display: flex;
+    justify-content: center;
+    color: var(--Green);
+    margin-bottom: 35px;
+}
+body .card .info :nth-child(3){
+    display: flex;
+    justify-content: center;
+    color: var(--White);
+    margin-bottom: 15px;
+}
+body .card .links a{
+    display: block;
+    display: flex;
+    justify-content: center;
+    background-color: var(--Grey);
+    margin: 10px 0px;
+    padding: 10px;
+    border-radius: 10px;
+    color: var(--White);
+    text-decoration: none;
+    transition: 0.5s ;
+}
+body .card .links a:hover{
+    color: var(--OffBlack);
+    background-color: var(--Green);
+}
